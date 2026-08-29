@@ -1,363 +1,1639 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Image Text Scroll</title>
+    <title>Yasin Mithani — Full Stack Developer</title>
 
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 
 <body>
 
 
-    <!-- HERO SECTION -->
+    <!-- ==================================================
+         LOADER
+    =================================================== -->
 
-    <section class="hero">
+    <div class="loader">
 
-        <div class="hero-glow"></div>
+        <div class="loader-noise"></div>
 
-        <div class="hero-line line-1"></div>
+        <div class="loader-inner">
 
-        <div class="hero-line line-2"></div>
+            <div class="loader-top">
 
+                <div class="loader-brand">
+                    YM<span>.</span>
+                </div>
 
-        <!-- NAVBAR -->
-
-        <nav class="navbar">
-
-            <div class="logo">syngri</div>
-
-
-            <div class="nav-links">
-
-                <a href="#">HOME</a>
-
-                <a href="#">SERVICES</a>
-
-                <a href="#">PROJECTS</a>
-
-                <a href="#">ABOUT</a>
+                <div class="loader-status">
+                    PORTFOLIO / 2026
+                </div>
 
             </div>
 
 
-            <button class="nav-btn">Contact us</button>
+            <div class="loader-center">
 
-        </nav>
+                <p class="loader-small-text">
+                    EXPERIENCE
+                </p>
 
-
-        <!-- HERO CONTENT -->
-
-        <div class="hero-content">
-
-
-            <!-- HERO TEXT -->
-
-            <div class="hero-text">
-
-                <div class="small-title">
-
-                    <span></span>
-
-                    DIGITAL EXPERIENCE STUDIO
-
-                </div>
-
-
-                <h1>
-
-                    Transform your ideas
-
-                    <br>
-
-                    into <span>digital success</span>
-
-                    <br>
-
-                    with us!
-
+                <h1 class="loader-title">
+                    YASIN
+                    <span>MITHANI</span>
                 </h1>
 
-
-                <p>
-
-                    We create powerful digital designs, immersive experiences
-
-                    and technology that brings your ideas to life.
-
-                </p>
+            </div>
 
 
-                <div class="hero-buttons">
+            <div class="loader-bottom">
 
-                    <a href="#" class="btn primary">
+                <div class="loader-loading-text">
+                    <span>LOADING EXPERIENCE</span>
+                    <span class="loader-percent">0%</span>
+                </div>
 
-                        Get started
+                <div class="loader-line">
+                    <div class="loader-line-progress"></div>
+                </div>
 
-                        <span>↗</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         MAIN WEBSITE
+    =================================================== -->
+
+    <div class="site-wrapper">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="header">
+
+            <div class="container">
+
+                <nav class="navbar navbar-expand-lg">
+
+                    <!-- Logo -->
+
+                    <a href="#home" class="navbar-brand logo">
+
+                        <span class="logo-symbol">
+                            YM
+                        </span>
+
+                        <span class="logo-name">
+                            Yasin<span>.</span>
+                        </span>
 
                     </a>
 
 
-                    <a href="#" class="btn secondary">
+                    <!-- Mobile Button -->
 
-                        Our work
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false"
+                        aria-label="Toggle navigation">
 
-                        <span>↗</span>
+                        <span class="navbar-toggler-icon"></span>
 
-                    </a>
+                    </button>
+
+
+                    <!-- Navigation -->
+
+                    <div class="collapse navbar-collapse" id="mainNavigation">
+
+                        <ul class="navbar-nav mx-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about">
+                                    About
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#skills">
+                                    Skills
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#services">
+                                    Services
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#projects">
+                                    Projects
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contact">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+
+
+                        <a href="#contact" class="header-cta">
+                            Let's Talk
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </nav>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ==================================================
+             HOME / HERO
+        =================================================== -->
+
+        <main>
+
+            <section id="home" class="hero-section">
+
+                <div class="hero-background-text">
+                    DEVELOPER
+                </div>
+
+
+                <div class="container">
+
+                    <div class="row align-items-center hero-row">
+
+
+                        <!-- Hero Content -->
+
+                        <div class="col-lg-7">
+
+                            <div class="hero-content">
+
+                                <div class="hero-intro">
+
+                                    <span class="hero-dot"></span>
+
+                                    <span>
+                                        AVAILABLE FOR WORK
+                                    </span>
+
+                                </div>
+
+
+                                <p class="hero-overline">
+                                    FULL STACK DEVELOPER
+                                </p>
+
+
+                                <h1 class="hero-title">
+
+                                    Building
+                                    <span class="outline-text">
+                                        digital
+                                    </span>
+
+                                    experiences
+                                    <span class="purple-text">
+                                        that move.
+                                    </span>
+
+                                </h1>
+
+
+                                <p class="hero-description">
+
+                                    I design and develop modern,
+                                    responsive and interactive web
+                                    experiences using clean code,
+                                    thoughtful design and meaningful
+                                    motion.
+
+                                </p>
+
+
+                                <div class="hero-actions">
+
+                                    <a href="#projects" class="hero-btn hero-btn-primary">
+                                        Explore My Work
+
+                                        <span class="btn-arrow">
+                                            ↗
+                                        </span>
+                                    </a>
+
+
+                                    <a href="#contact" class="hero-btn hero-btn-outline">
+                                        Let's Connect
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Hero Visual -->
+
+                        <div class="col-lg-5">
+
+                            <div class="hero-visual">
+
+
+                                <div class="hero-image-frame">
+
+                                    <div class="hero-image-overlay"></div>
+
+                                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
+                                        alt="Developer workspace" class="hero-image">
+
+                                </div>
+
+
+                                <!-- Floating Card -->
+
+                                <div class="hero-floating-card hero-card-one">
+
+                                    <span class="floating-number">
+                                        01
+                                    </span>
+
+                                    <span>
+                                        Frontend
+                                    </span>
+
+                                </div>
+
+
+                                <div class="hero-floating-card hero-card-two">
+
+                                    <span>
+                                        GSAP
+                                    </span>
+
+                                    <span class="floating-arrow">
+                                        ↗
+                                    </span>
+
+                                </div>
+
+
+                                <div class="hero-orbit">
+
+                                    <span>
+                                        SCROLL • EXPLORE • CREATE •
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Bottom -->
+
+                <div class="hero-bottom">
+
+                    <div class="hero-scroll">
+
+                        <span class="scroll-number">
+                            01
+                        </span>
+
+                        <span class="scroll-text">
+                            SCROLL TO EXPLORE
+                        </span>
+
+                        <span class="scroll-line"></span>
+
+                    </div>
+
+
+                    <div class="hero-location">
+                        <span>INDIA</span>
+                        <span>•</span>
+                        <span>CREATIVE DEVELOPER</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 ABOUT
+            =================================================== -->
+
+            <section id="about" class="about-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            02 / ABOUT
+                        </span>
+
+                        <span>
+                            WHO I AM
+                        </span>
+
+                    </div>
+
+
+                    <div class="row align-items-center">
+
+
+                        <!-- About Image -->
+
+                        <div class="col-lg-5">
+
+                            <div class="about-visual">
+
+                                <div class="about-image-wrap">
+
+                                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+                                        alt="Web development workspace" class="about-image">
+
+                                </div>
+
+
+                                <div class="about-image-number">
+                                    02
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- About Content -->
+
+                        <div class="col-lg-7">
+
+                            <div class="about-content">
+
+                                <p class="section-kicker">
+                                    A LITTLE ABOUT ME
+                                </p>
+
+
+                                <h2 class="section-title about-title">
+
+                                    I turn ideas into
+                                    <span class="purple-text">
+                                        interactive
+                                    </span>
+                                    digital experiences.
+
+                                </h2>
+
+
+                                <div class="about-copy">
+
+                                    <p>
+                                        I'm a passionate Full Stack
+                                        Developer focused on building
+                                        modern websites that combine
+                                        strong development with engaging
+                                        visual experiences.
+                                    </p>
+
+                                    <p>
+                                        I enjoy working with frontend
+                                        technologies, backend systems and
+                                        animation to create interfaces
+                                        that feel smooth, purposeful and
+                                        memorable.
+                                    </p>
+
+                                </div>
+
+
+                                <div class="about-stats">
+
+
+                                    <div class="about-stat">
+
+                                        <strong>
+                                            10+
+                                        </strong>
+
+                                        <span>
+                                            Projects
+                                        </span>
+
+                                    </div>
+
+
+                                    <div class="about-stat">
+
+                                        <strong>
+                                            06+
+                                        </strong>
+
+                                        <span>
+                                            Technologies
+                                        </span>
+
+                                    </div>
+
+
+                                    <div class="about-stat">
+
+                                        <strong>
+                                            ∞
+                                        </strong>
+
+                                        <span>
+                                            Curiosity
+                                        </span>
+
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 SKILLS
+            =================================================== -->
+
+            <section id="skills" class="skills-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            03 / SKILLS
+                        </span>
+
+                        <span>
+                            MY TOOLKIT
+                        </span>
+
+                    </div>
+
+
+                    <div class="skills-heading-row">
+
+                        <div>
+
+                            <p class="section-kicker">
+                                TECHNOLOGIES
+                            </p>
+
+                            <h2 class="section-title skills-title">
+
+                                Tools I use to
+                                <span class="purple-text">
+                                    build.
+                                </span>
+
+                            </h2>
+
+                        </div>
+
+
+                        <p class="section-side-text">
+
+                            A growing toolkit focused on creating
+                            scalable, responsive and interactive
+                            experiences.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Skills Cards -->
+
+                    <div class="row g-0 skills-grid">
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-left">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        01
+                                    </span>
+
+                                    <span>
+                                        FRONTEND
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    HTML5
+                                </h3>
+
+                                <p>
+                                    Semantic and accessible structure
+                                    for modern web experiences.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-top">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        02
+                                    </span>
+
+                                    <span>
+                                        FRONTEND
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    CSS3
+                                </h3>
+
+                                <p>
+                                    Responsive layouts, visual systems
+                                    and polished interfaces.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-right">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        03
+                                    </span>
+
+                                    <span>
+                                        FRAMEWORK
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    Bootstrap
+                                </h3>
+
+                                <p>
+                                    Flexible responsive layouts built
+                                    with a powerful grid system.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-bottom">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        04
+                                    </span>
+
+                                    <span>
+                                        LANGUAGE
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    JavaScript
+                                </h3>
+
+                                <p>
+                                    Dynamic interactions and meaningful
+                                    frontend functionality.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-left">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        05
+                                    </span>
+
+                                    <span>
+                                        ANIMATION
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    GSAP
+                                </h3>
+
+                                <p>
+                                    Timeline, text and scroll-based
+                                    animation experiences.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-4">
+
+                            <article class="skill-card skill-from-right">
+
+                                <div class="skill-card-top">
+
+                                    <span>
+                                        06
+                                    </span>
+
+                                    <span>
+                                        FRONTEND
+                                    </span>
+
+                                </div>
+
+                                <h3>
+                                    React.js
+                                </h3>
+
+                                <p>
+                                    Component-driven interfaces for
+                                    modern web applications.
+                                </p>
+
+                                <div class="skill-card-arrow">
+                                    ↗
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 SERVICES
+            =================================================== -->
+
+            <section id="services" class="services-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line section-top-dark">
+
+                        <span>
+                            04 / SERVICES
+                        </span>
+
+                        <span>
+                            WHAT I DO
+                        </span>
+
+                    </div>
+
+
+                    <div class="services-heading">
+
+                        <p class="section-kicker">
+                            MY SERVICES
+                        </p>
+
+                        <h2 class="section-title services-title">
+
+                            From concept to
+                            <span>
+                                digital experience.
+                            </span>
+
+                        </h2>
+
+                    </div>
+
+
+                    <div class="services-list">
+
+
+                        <article class="service-item service-from-left">
+
+                            <div class="service-number">
+                                01
+                            </div>
+
+                            <div class="service-main">
+
+                                <h3>
+                                    Frontend Development
+                                </h3>
+
+                                <p>
+                                    Building responsive, accessible and
+                                    visually polished interfaces.
+                                </p>
+
+                            </div>
+
+                            <div class="service-arrow">
+                                ↗
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-item service-from-right">
+
+                            <div class="service-number">
+                                02
+                            </div>
+
+                            <div class="service-main">
+
+                                <h3>
+                                    Full Stack Development
+                                </h3>
+
+                                <p>
+                                    Creating complete web applications
+                                    from frontend to backend.
+                                </p>
+
+                            </div>
+
+                            <div class="service-arrow">
+                                ↗
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-item service-from-left">
+
+                            <div class="service-number">
+                                03
+                            </div>
+
+                            <div class="service-main">
+
+                                <h3>
+                                    Interactive Web Experiences
+                                </h3>
+
+                                <p>
+                                    Creating smooth and meaningful motion
+                                    using GSAP.
+                                </p>
+
+                            </div>
+
+                            <div class="service-arrow">
+                                ↗
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-item service-from-right">
+
+                            <div class="service-number">
+                                04
+                            </div>
+
+                            <div class="service-main">
+
+                                <h3>
+                                    Responsive Web Design
+                                </h3>
+
+                                <p>
+                                    Designing experiences that work
+                                    beautifully across every screen.
+                                </p>
+
+                            </div>
+
+                            <div class="service-arrow">
+                                ↗
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 PROJECTS
+            =================================================== -->
+
+            <section id="projects" class="projects-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            05 / PROJECTS
+                        </span>
+
+                        <span>
+                            SELECTED WORK
+                        </span>
+
+                    </div>
+
+
+                    <div class="projects-heading">
+
+                        <p class="section-kicker">
+                            MY WORK
+                        </p>
+
+                        <h2 class="section-title projects-title">
+
+                            Selected projects
+                            <span>
+                                & experiments.
+                            </span>
+
+                        </h2>
+
+                    </div>
+
+
+                    <div class="projects-list">
+
+
+                        <!-- Project 01 -->
+
+                        <article class="project project-large project-from-left">
+
+                            <div class="project-image">
+
+                                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1600&q=85"
+                                    alt="Creative website project">
+
+                                <div class="project-overlay">
+
+                                    <span>
+                                        VIEW PROJECT ↗
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="project-info">
+
+                                <div>
+
+                                    <span class="project-number">
+                                        01
+                                    </span>
+
+                                    <h3>
+                                        Creative Digital Experience
+                                    </h3>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        Interactive Website
+                                    </p>
+
+                                    <span>
+                                        HTML / CSS / JS / GSAP
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- Project 02 -->
+
+                        <article class="project project-from-right">
+
+                            <div class="project-image">
+
+                                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=85"
+                                    alt="Dashboard project">
+
+                                <div class="project-overlay">
+
+                                    <span>
+                                        VIEW PROJECT ↗
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="project-info">
+
+                                <div>
+
+                                    <span class="project-number">
+                                        02
+                                    </span>
+
+                                    <h3>
+                                        Modern Dashboard
+                                    </h3>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        Web Application
+                                    </p>
+
+                                    <span>
+                                        HTML / CSS / Bootstrap / JS
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- Project 03 -->
+
+                        <article class="project project-from-left">
+
+                            <div class="project-image">
+
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=85"
+                                    alt="Analytics dashboard project">
+
+                                <div class="project-overlay">
+
+                                    <span>
+                                        VIEW PROJECT ↗
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="project-info">
+
+                                <div>
+
+                                    <span class="project-number">
+                                        03
+                                    </span>
+
+                                    <h3>
+                                        Analytics Platform
+                                    </h3>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        Full Stack Application
+                                    </p>
+
+                                    <span>
+                                        React / Node / Express / MongoDB
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- Project 04 -->
+
+                        <article class="project project-large project-from-right">
+
+                            <div class="project-image">
+
+                                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1600&q=85"
+                                    alt="Interactive web project">
+
+                                <div class="project-overlay">
+
+                                    <span>
+                                        VIEW PROJECT ↗
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="project-info">
+
+                                <div>
+
+                                    <span class="project-number">
+                                        04
+                                    </span>
+
+                                    <h3>
+                                        Interactive Experience
+                                    </h3>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        Motion Website
+                                    </p>
+
+                                    <span>
+                                        JavaScript / GSAP / ScrollTrigger
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 EXPERIENCE / JOURNEY
+            =================================================== -->
+
+            <section id="experience" class="experience-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            06 / JOURNEY
+                        </span>
+
+                        <span>
+                            LEARNING PATH
+                        </span>
+
+                    </div>
+
+
+                    <div class="experience-heading">
+
+                        <p class="section-kicker">
+                            MY JOURNEY
+                        </p>
+
+                        <h2 class="section-title experience-title">
+
+                            Always learning.
+                            <span>
+                                Always building.
+                            </span>
+
+                        </h2>
+
+                    </div>
+
+
+                    <div class="experience-list">
+
+
+                        <article class="experience-item experience-from-left">
+
+                            <div class="experience-year">
+                                2025
+                            </div>
+
+                            <div class="experience-content">
+
+                                <span>
+                                    FOUNDATION
+                                </span>
+
+                                <h3>
+                                    Web Development
+                                </h3>
+
+                                <p>
+                                    Started building strong fundamentals
+                                    with HTML, CSS and JavaScript.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="experience-item experience-from-right">
+
+                            <div class="experience-year">
+                                2025
+                            </div>
+
+                            <div class="experience-content">
+
+                                <span>
+                                    FRONTEND
+                                </span>
+
+                                <h3>
+                                    Modern UI Development
+                                </h3>
+
+                                <p>
+                                    Worked with Bootstrap, JavaScript and
+                                    modern component-based development.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="experience-item experience-from-left">
+
+                            <div class="experience-year">
+                                2026
+                            </div>
+
+                            <div class="experience-content">
+
+                                <span>
+                                    INTERACTION
+                                </span>
+
+                                <h3>
+                                    GSAP & Interactive Experiences
+                                </h3>
+
+                                <p>
+                                    Building smooth animated interfaces
+                                    using timelines, text animation,
+                                    ScrollTrigger and motion.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 FEEDBACK
+            =================================================== -->
+
+            <section class="feedback-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            07 / FEEDBACK
+                        </span>
+
+                        <span>
+                            KIND WORDS
+                        </span>
+
+                    </div>
+
+
+                    <div class="feedback-wrapper">
+
+
+                        <div class="feedback-mark">
+                            “
+                        </div>
+
+
+                        <blockquote class="feedback-text">
+
+                            Great work comes from curiosity,
+                            attention to detail and the desire
+                            to keep improving.
+
+                        </blockquote>
+
+
+                        <div class="feedback-bottom">
+
+                            <span>
+                                YASIN MITHANI
+                            </span>
+
+                            <span>
+                                DEVELOPER / CREATOR
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ==================================================
+                 CONTACT
+            =================================================== -->
+
+            <section id="contact" class="contact-section">
+
+                <div class="container">
+
+
+                    <div class="section-top-line">
+
+                        <span>
+                            08 / CONTACT
+                        </span>
+
+                        <span>
+                            LET'S TALK
+                        </span>
+
+                    </div>
+
+
+                    <div class="row">
+
+
+                        <!-- Contact Content -->
+
+                        <div class="col-lg-7">
+
+                            <div class="contact-content">
+
+                                <p class="section-kicker">
+                                    HAVE A PROJECT?
+                                </p>
+
+
+                                <h2 class="contact-title">
+
+                                    Let's create
+                                    something
+                                    <span>
+                                        meaningful.
+                                    </span>
+
+                                </h2>
+
+
+                                <p class="contact-description">
+
+                                    Whether you have a project in mind,
+                                    an idea to explore or simply want to
+                                    connect, I'd love to hear from you.
+
+                                </p>
+
+
+                                <a href="mailto:hello@example.com" class="contact-email">
+                                    hello@example.com
+                                    <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Contact Form -->
+
+                        <div class="col-lg-5">
+
+                            <form class="contact-form">
+
+
+                                <div class="form-field">
+
+                                    <label for="name">
+                                        Your Name
+                                    </label>
+
+                                    <input type="text" id="name" name="name" placeholder="John Doe">
+
+                                </div>
+
+
+                                <div class="form-field">
+
+                                    <label for="email">
+                                        Your Email
+                                    </label>
+
+                                    <input type="email" id="email" name="email" placeholder="john@example.com">
+
+                                </div>
+
+
+                                <div class="form-field">
+
+                                    <label for="message">
+                                        Your Message
+                                    </label>
+
+                                    <textarea id="message" name="message" rows="5"
+                                        placeholder="Tell me about your project..."></textarea>
+
+                                </div>
+
+
+                                <button type="submit" class="contact-submit">
+
+                                    Send Message
+
+                                    <span>
+                                        ↗
+                                    </span>
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+
+        <!-- ==================================================
+             FOOTER
+        =================================================== -->
+
+        <footer class="footer">
+
+            <div class="container">
+
+
+                <div class="footer-top">
+
+
+                    <div class="footer-brand">
+
+                        <a href="#home">
+                            Yasin<span>.</span>
+                        </a>
+
+                        <p>
+                            Full Stack Developer creating
+                            meaningful digital experiences.
+                        </p>
+
+                    </div>
+
+
+                    <div class="footer-links">
+
+                        <a href="#home">
+                            Home
+                        </a>
+
+                        <a href="#about">
+                            About
+                        </a>
+
+                        <a href="#projects">
+                            Projects
+                        </a>
+
+                        <a href="#contact">
+                            Contact
+                        </a>
+
+                    </div>
+
+
+                    <div class="footer-socials">
+
+                        <a href="#">
+                            GitHub ↗
+                        </a>
+
+                        <a href="#">
+                            LinkedIn ↗
+                        </a>
+
+                        <a href="#">
+                            Instagram ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-bottom">
+
+                    <span>
+                        © 2026 Yasin Mithani
+                    </span>
+
+                    <span>
+                        BUILT WITH HTML / CSS / JS / GSAP
+                    </span>
 
                 </div>
 
             </div>
 
+        </footer>
 
-            <!-- HERO VISUAL -->
 
-            <div class="hero-visual">
+    </div>
 
-                <div class="orbit">
 
-                    <div class="orbit-ring orbit-ring-1"></div>
 
-                    <div class="orbit-ring orbit-ring-2"></div>
+    <!-- ==================================================
+         BOOTSTRAP JS
+    =================================================== -->
 
-                    <div class="orbit-ring orbit-ring-3"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
 
-                    <div class="orbit-ring orbit-ring-4"></div>
 
-                    <div class="orbit-ring orbit-ring-5"></div>
+    <!-- ==================================================
+         GSAP
+    =================================================== -->
 
-                    <div class="orbit-core"></div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js">
+    </script>
 
-                </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js">
+    </script>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js">
+    </script>
 
-                <div class="visual-glow"></div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js">
+    </script>
 
-            </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js">
+    </script>
 
 
-        </div>
+    <!-- Custom JS -->
 
-    </section>
-
-
-
-    <!-- SHOWCASE SECTION -->
-
-    <section class="showcase">
-
-        <div class="content">
-
-
-            <!-- IMAGE -->
-
-            <div class="image-box">
-
-                <img
-
-                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200"
-
-                    alt="Workspace"
-
-                >
-
-            </div>
-
-
-            <!-- TEXT -->
-
-            <div class="text-box">
-
-                <span>01 / OUR VALUES</span>
-
-
-                <h2>
-
-                    Great work
-
-                    <br>
-
-                    starts with
-
-                    <br>
-
-                    great ideas.
-
-                </h2>
-
-
-                <p>
-
-                    We believe in creating meaningful experiences through
-
-                    curiosity, creativity and attention to every detail.
-
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <!-- SCROLL SECTION -->
-
-    <section class="scroll-section">
-
-        <div class="horizontal">
-
-
-            <!-- CARD 01 -->
-
-            <div class="scroll-1">
-
-                <span class="number">01</span>
-
-                <span class="label">OUR VALUE</span>
-
-
-                <h2>Curiosity</h2>
-
-
-                <p>
-
-                    We stay curious, ask better questions and constantly
-
-                    explore new ideas and possibilities.
-
-                </p>
-
-
-                <div class="card-footer">
-
-                    <span>01</span>
-
-                    <span>↗</span>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- CARD 02 -->
-
-            <div class="scroll-1">
-
-                <span class="number">02</span>
-
-                <span class="label">OUR VALUE</span>
-
-
-                <h2>Creativity</h2>
-
-
-                <p>
-
-                    We transform ideas into unique experiences through
-
-                    imagination, experimentation and creative thinking.
-
-                </p>
-
-
-                <div class="card-footer">
-
-                    <span>02</span>
-
-                    <span>↗</span>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- CARD 03 -->
-
-            <div class="scroll-1">
-
-                <span class="number">03</span>
-
-                <span class="label">OUR VALUE</span>
-
-
-                <h2>Collaboration</h2>
-
-
-                <p>
-
-                    We believe great things happen when different perspectives
-
-                    come together to create something meaningful.
-
-                </p>
-
-
-                <div class="card-footer">
-
-                    <span>03</span>
-
-                    <span>↗</span>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- CARD 04 -->
-
-            <div class="scroll-1">
-
-                <span class="number">04</span>
-
-                <span class="label">OUR VALUE</span>
-
-
-                <h2>Impact</h2>
-
-
-                <p>
-
-                    Everything we create has a purpose and should deliver real
-
-                    value that leaves a lasting impact.
-
-                </p>
-
-
-                <div class="card-footer">
-
-                    <span>04</span>
-
-                    <span>↗</span>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
+
+
 </body>
+
 </html>
