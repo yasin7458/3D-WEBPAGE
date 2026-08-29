@@ -1,27 +1,52 @@
-/* =========================================================
-   GSAP PLUGINS
-========================================================= */
+let siteRevealed = false;
 
-gsap.registerPlugin(
-    ScrollTrigger,
-    SplitText,
-    MotionPathPlugin,
-    TextPlugin
-);
+function forceRevealSite() {
+
+    if (siteRevealed) {
+        return;
+    }
+
+    siteRevealed = true;
+
+    const loader = document.querySelector(".loader");
+
+    if (loader) {
+
+        loader.style.transition = "opacity 0.5s ease, transform 0.6s ease";
+        loader.style.opacity = "0";
+        loader.style.pointerEvents = "none";
+
+        setTimeout(() => {
+            loader.style.display = "none";
+        }, 650);
+
+    }
+
+}
+
+// Game te thay — 4 second pachi loader chokku hati javo joiye
+setTimeout(forceRevealSite, 4000);
 
 
-/* =========================================================
-   GLOBAL SETTINGS
-========================================================= */
+try {
 
-gsap.config({
-    nullTargetWarn: false
-});
+    gsap.registerPlugin(
+        ScrollTrigger,
+        SplitText,
+        MotionPathPlugin,
+        TextPlugin
+    );
 
+    gsap.config({
+        nullTargetWarn: false
+    });
 
-/* =========================================================
-   LOADER
-========================================================= */
+} catch (err) {
+
+    console.error("GSAP plugins load thai nathi shakya:", err);
+    forceRevealSite();
+
+}
 
 function initLoader() {
 
@@ -53,15 +78,15 @@ function initLoader() {
     const loaderTimeline = gsap.timeline({
         onComplete: () => {
 
-            startHomeAnimation();
+            try {
+                startHomeAnimation();
+            } catch (err) {
+                console.error("Home animation ma error:", err);
+                forceRevealSite();
+            }
 
         }
     });
-
-
-    /* ---------------------------------------------------------
-       Loader title entrance
-    --------------------------------------------------------- */
 
     if (loaderSplit) {
 
@@ -80,11 +105,6 @@ function initLoader() {
 
     }
 
-
-    /* ---------------------------------------------------------
-       Progress
-    --------------------------------------------------------- */
-
     loaderTimeline.to(".loader-line-progress", {
 
         width: "100%",
@@ -94,11 +114,6 @@ function initLoader() {
         ease: "power3.inOut"
 
     }, "-=0.55");
-
-
-    /* ---------------------------------------------------------
-       Percentage
-    --------------------------------------------------------- */
 
     loaderTimeline.to(".loader-percent", {
 
@@ -114,11 +129,6 @@ function initLoader() {
 
     }, "<");
 
-
-    /* ---------------------------------------------------------
-       Loader bottom information
-    --------------------------------------------------------- */
-
     loaderTimeline.to(".loader-loading-text", {
 
         y: -10,
@@ -130,11 +140,6 @@ function initLoader() {
         ease: "power2.out"
 
     }, "-=0.4");
-
-
-    /* ---------------------------------------------------------
-       Loader title exit
-    --------------------------------------------------------- */
 
     if (loaderSplit) {
 
@@ -154,11 +159,6 @@ function initLoader() {
 
     }
 
-
-    /* ---------------------------------------------------------
-       Loader disappears
-    --------------------------------------------------------- */
-
     loaderTimeline.to(loader, {
 
         yPercent: -100,
@@ -170,11 +170,6 @@ function initLoader() {
     }, "-=0.35");
 
 }
-
-
-/* =========================================================
-   HOME / HERO ANIMATION
-========================================================= */
 
 function startHomeAnimation() {
 
@@ -201,11 +196,6 @@ function startHomeAnimation() {
 
     });
 
-
-    /* ---------------------------------------------------------
-       Hero intro
-    --------------------------------------------------------- */
-
     heroTimeline.from(".hero-intro", {
 
         y: 35,
@@ -215,11 +205,6 @@ function startHomeAnimation() {
         duration: 0.7
 
     });
-
-
-    /* ---------------------------------------------------------
-       Hero overline - SplitText
-    --------------------------------------------------------- */
 
     const heroOverline =
         document.querySelector(".hero-overline");
@@ -251,11 +236,6 @@ function startHomeAnimation() {
 
     }
 
-
-    /* ---------------------------------------------------------
-       Hero title - SplitText chars
-    --------------------------------------------------------- */
-
     const heroTitle =
         document.querySelector(".hero-title");
 
@@ -285,11 +265,6 @@ function startHomeAnimation() {
         }, "-=0.25");
 
     }
-
-
-    /* ---------------------------------------------------------
-       Hero description - SplitText lines
-    --------------------------------------------------------- */
 
     const heroDescription =
         document.querySelector(".hero-description");
@@ -321,11 +296,6 @@ function startHomeAnimation() {
 
     }
 
-
-    /* ---------------------------------------------------------
-       Hero buttons
-    --------------------------------------------------------- */
-
     heroTimeline.from(".hero-actions", {
 
         y: 30,
@@ -336,11 +306,6 @@ function startHomeAnimation() {
 
     }, "-=0.35");
 
-
-    /* ---------------------------------------------------------
-       Hero image reveal
-    --------------------------------------------------------- */
-
     heroTimeline.from(".hero-image-frame", {
 
         clipPath: "inset(100% 0 0 0)",
@@ -350,11 +315,6 @@ function startHomeAnimation() {
         ease: "power4.inOut"
 
     }, "-=0.75");
-
-
-    /* ---------------------------------------------------------
-       Floating cards
-    --------------------------------------------------------- */
 
     heroTimeline.from(".hero-floating-card", {
 
@@ -372,11 +332,6 @@ function startHomeAnimation() {
 
     }, "-=0.65");
 
-
-    /* ---------------------------------------------------------
-       Orbit
-    --------------------------------------------------------- */
-
     heroTimeline.from(".hero-orbit", {
 
         scale: 0,
@@ -389,11 +344,6 @@ function startHomeAnimation() {
 
     }, "-=0.55");
 
-
-    /* ---------------------------------------------------------
-       Hero bottom
-    --------------------------------------------------------- */
-
     heroTimeline.from(".hero-bottom", {
 
         y: 20,
@@ -403,11 +353,6 @@ function startHomeAnimation() {
         duration: 0.6
 
     }, "-=0.35");
-
-
-    /* ---------------------------------------------------------
-       MotionPath
-    --------------------------------------------------------- */
 
     const orbit = document.querySelector(".hero-orbit");
 
@@ -453,11 +398,6 @@ function startHomeAnimation() {
 
 }
 
-
-/* =========================================================
-   REUSABLE SPLIT TEXT
-========================================================= */
-
 function splitTextReveal(
     selector,
     type = "words,chars"
@@ -472,12 +412,13 @@ function splitTextReveal(
     }
 
 
-    const split = SplitText.create(
-        element,
-        {
-            type: type
-        }
-    );
+    const split =
+        SplitText.create(
+            element,
+            {
+                type: type
+            }
+        );
 
 
     gsap.from(split.chars || split.words, {
@@ -508,11 +449,6 @@ function splitTextReveal(
     });
 
 }
-
-
-/* =========================================================
-   SPLIT TEXT SECTION HEADINGS
-========================================================= */
 
 function initTextAnimations() {
 
@@ -558,11 +494,6 @@ function initTextAnimations() {
     );
 
 }
-
-
-/* =========================================================
-   ABOUT
-========================================================= */
 
 function initAboutAnimation() {
 
@@ -614,11 +545,6 @@ function initAboutAnimation() {
 
     }
 
-
-    /* ---------------------------------------------------------
-       Image reveal
-    --------------------------------------------------------- */
-
     gsap.from(".about-image-wrap", {
 
         clipPath:
@@ -641,11 +567,6 @@ function initAboutAnimation() {
         }
 
     });
-
-
-    /* ---------------------------------------------------------
-       Stats
-    --------------------------------------------------------- */
 
     gsap.from(".about-stat", {
 
@@ -673,11 +594,6 @@ function initAboutAnimation() {
     });
 
 }
-
-
-/* =========================================================
-   SKILL CARDS
-========================================================= */
 
 function initSkillsAnimation() {
 
@@ -781,11 +697,6 @@ function initSkillsAnimation() {
 
 }
 
-
-/* =========================================================
-   SERVICES
-========================================================= */
-
 function initServicesAnimation() {
 
     gsap.utils
@@ -869,11 +780,6 @@ function initServicesAnimation() {
 
 }
 
-
-/* =========================================================
-   PROJECTS
-========================================================= */
-
 function initProjectsAnimation() {
 
     gsap.utils
@@ -885,11 +791,6 @@ function initProjectsAnimation() {
                 index % 2 === 0
                     ? -160
                     : 160;
-
-
-            /* -------------------------------------------------
-               Project wrapper
-            ------------------------------------------------- */
 
             gsap.from(project, {
 
@@ -913,11 +814,6 @@ function initProjectsAnimation() {
                 }
 
             });
-
-
-            /* -------------------------------------------------
-               Project image reveal
-            ------------------------------------------------- */
 
             const image =
                 project.querySelector(
@@ -952,11 +848,6 @@ function initProjectsAnimation() {
                 });
 
             }
-
-
-            /* -------------------------------------------------
-               Project title
-            ------------------------------------------------- */
 
             const title =
                 project.querySelector(
@@ -1008,11 +899,6 @@ function initProjectsAnimation() {
         });
 
 }
-
-
-/* =========================================================
-   EXPERIENCE
-========================================================= */
 
 function initExperienceAnimation() {
 
@@ -1097,11 +983,6 @@ function initExperienceAnimation() {
 
 }
 
-
-/* =========================================================
-   FEEDBACK
-========================================================= */
-
 function initFeedbackAnimation() {
 
     const feedback =
@@ -1174,11 +1055,6 @@ function initFeedbackAnimation() {
     });
 
 }
-
-
-/* =========================================================
-   CONTACT
-========================================================= */
 
 function initContactAnimation() {
 
@@ -1265,11 +1141,6 @@ function initContactAnimation() {
 
     });
 
-
-    /* ---------------------------------------------------------
-       Form fields
-    --------------------------------------------------------- */
-
     gsap.from(".form-field", {
 
         y: 25,
@@ -1320,11 +1191,6 @@ function initContactAnimation() {
     });
 
 }
-
-
-/* =========================================================
-   FOOTER
-========================================================= */
 
 function initFooterAnimation() {
 
@@ -1406,11 +1272,6 @@ function initFooterAnimation() {
 
 }
 
-
-/* =========================================================
-   ALL SCROLL ANIMATIONS
-========================================================= */
-
 function initScrollAnimations() {
 
     initTextAnimations();
@@ -1435,24 +1296,19 @@ function initScrollAnimations() {
 
 }
 
-
-/* =========================================================
-   INITIALIZE
-========================================================= */
-
 window.addEventListener(
     "load",
     () => {
 
-        initLoader();
+        try {
+            initLoader();
+        } catch (err) {
+            console.error("Loader start thai nathi shakyu:", err);
+            forceRevealSite();
+        }
 
     }
 );
-
-
-/* =========================================================
-   RESIZE
-========================================================= */
 
 let resizeTimer;
 
